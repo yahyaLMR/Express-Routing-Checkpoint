@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <%- include('partials/navbar') %>
+    <main class="container">
+      <h1>Contact Us</h1>
+      <p>
+        Reach out during working hours and we'll respond promptly. This form is
+        just a placeholder—wire it up to a backend or service later.
+      </p>
+      <form class="contact-form" method="post" action="#" onsubmit="return false;">
+        <label>
+          Name
+          <input type="text" placeholder="Your name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          Message
+          <textarea rows="5" placeholder="How can we help?" required></textarea>
+        </label>
+        <button type="submit" disabled>Send (demo only)</button>
+      </form>
+    </main>
+  </body>
+  </html>

@@ -1,0 +1,54 @@
+# Node dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+
+# Build outputs
+/dist
+/.cache
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Optional lock files (keep if used)
+# Uncomment if you don't want lock files tracked
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Debugger outputs
+node_modules/.cache/
+
+# EJS compiled caches (if any tooling generates)
+*.ejs.cache
+
+# Logs directory
+logs/
+
+# Local secrets
+.secret*
+
+# Nodemon artifacts
+.nodemon*
